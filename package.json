@@ -1,0 +1,33 @@
+{
+  "name": "harukok",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#lib/*": "./src/lib/*"
+  },
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./jsconfig.json",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "robots-parser": "^3.0.1"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "^6.0.7",
+    "@sveltejs/adapter-vercel": "7.0.5",
+    "@sveltejs/kit": "3.5.3",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
+    "svelte": "5.61.1",
+    "svelte-check": "4.8.1",
+    "typescript": "^6.0.0",
+    "vite": "8.4.4"
+  }
+}

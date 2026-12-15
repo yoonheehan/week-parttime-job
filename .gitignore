@@ -1,0 +1,15 @@
+.work/
+.venv/
+__pycache__/
+*.pyc
+*.log
+data/*.tmp
+data/*.sqlite*
+data/jobs.json
+지원서 초안/
+node_modules/
+.svelte-kit/
+.vercel/
+.env*
+!.env.example
+build/

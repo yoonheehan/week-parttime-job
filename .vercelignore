@@ -1,0 +1,14 @@
+node_modules/
+build/
+.svelte-kit/
+.vercel/
+.venv/
+.work/
+__pycache__/
+tests/
+.env*
+*.cmd
+*.log
+지원서 초안/
+data/jobs.json
+README.md
